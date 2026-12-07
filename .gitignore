@@ -11,3 +11,9 @@ ENV/
 # Application configuration & user progress database
 config.json
 last_read.txt
+island.log
+
+# Build output
+build/
+dist/
+*.spec

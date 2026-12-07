@@ -1,3 +1,14 @@
-requests>=2.31.0
+# Island (default mode)
+PySide6-Essentials>=6.7
+winrt-runtime>=3.0
+winrt-Windows.Media>=3.0
+winrt-Windows.Media.Control>=3.0
+winrt-Windows.Storage.Streams>=3.0
+winrt-Windows.Foundation>=3.0
+winrt-Windows.Foundation.Collections>=3.0
+pycaw>=20240210
+hijridate>=2.5
+
+# Classic notification mode
 plyer>=2.1.0
 winotify>=1.1.0
